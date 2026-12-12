@@ -63,9 +63,8 @@ My interests lies in building practical AI solutions that bridge research and re
 - Google Colab
 - VS Code
 - PyCharm
-- Confluence
+- Atlassian Confluence
 - JIRA
-
 
 ### Cloud & Platforms
 - AWS SageMaker
