@@ -25,7 +25,7 @@ My interests lies in building practical AI solutions that bridge research and re
 - Object Detection using YOLO
 - Digital Image Processing
 - Space Technolgy
-- QGIS Software 
+- QGIS Tool 
 - Geospatial Analysis
 - Applied Machine Learning
 - Thermal IR/FLIR Object Detection 
