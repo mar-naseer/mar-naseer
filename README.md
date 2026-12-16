@@ -58,6 +58,7 @@ My interests lies in building practical AI solutions that bridge research and re
 ### Frameworks & Tools
 - Flask
 - Django
+- Ultralytics
 - Streamlit
 - Git & GitHub
 - Jupyter Notebook
