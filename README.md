@@ -104,7 +104,7 @@ Computer Vision project using YOLO-based object detection for identifying weed s
 - Deep Learning Model Optimization
 - End-to-End ML Pipelines
 - MLOps Fundamentals
-
+- Object Tracking
 
 ---
 
