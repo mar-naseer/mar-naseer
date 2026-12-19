@@ -83,6 +83,7 @@ My interests lies in building practical AI solutions that bridge research and re
 
 ## 📌 Featured Projects
 
+
 ### ImgKIT
 Image manipulation and geospatial raster processing toolkit developed during my internship at Azista. Supports image enhancement, histogram analysis, GeoTIFF processing, raster metadata extraction, resampling techniques, and multi-output workflows.
 ### AI Job Matching Assistant
