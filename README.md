@@ -64,6 +64,7 @@ My interests lies in building practical AI solutions that bridge research and re
 - PyCharm
 - Atlassian Confluence & JIRA
 
+
 ### Cloud & Platforms
 - AWS SageMaker
 - Amazon S3
