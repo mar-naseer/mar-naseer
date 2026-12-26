@@ -1,4 +1,4 @@
-# Hi there! 👋 
+7# Hi there! 👋 
 
 I'm A Rehman Naseer Md! 🤖
 
@@ -6,7 +6,6 @@ I'm A Rehman Naseer Md! 🤖
 **ML Engineer @ Azista APRIL (Advanced Pixel Research & Intelligence Lab), Hyderabad, India.**
 
 **B.E CSE (AI & ML) | Osmania University.**
-
 
 I am an AI/ML enthusiast with hands-on experience in Machine Learning, Computer Vision, Image Processing, Remote Sensing and Python development.
 
