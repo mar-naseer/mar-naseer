@@ -10,7 +10,6 @@ I'm A Rehman Naseer Md! 🤖
 
 I am an AI/ML enthusiast with hands-on experience in Machine Learning, Computer Vision, Image Processing, Remote Sensing and Python development.
 
-
 🛰️Currently, I work as an ML Engineer at APRIL,Azista Space Hyderabad, TG. where I contribute to image analytics and object detection/tracking workflows involving aerial and satellite imagery.
 
 
