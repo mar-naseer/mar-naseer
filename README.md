@@ -92,6 +92,7 @@ NLP-based application that matches resumes with job descriptions using semantic 
 ### Automobile Price Prediction
 Machine Learning project utilizing regression models and Flask deployment for real-time price prediction.
 
+
 ### Cotton Weed Detection
 Computer Vision project using YOLO-based object detection for identifying weed species in agricultural fields.
 ---
